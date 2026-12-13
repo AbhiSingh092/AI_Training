@@ -1,7 +1,7 @@
 from pydantic import BaseModel, Field, ConfigDict
-from typing import Literal
+from decimal import Decimal
 
-
+    
 class EmployeeLeaveBase(BaseModel):
 
     EmployeeName: str = Field(min_length=2)
@@ -12,7 +12,7 @@ class EmployeeLeaveBase(BaseModel):
 
     Reason: str = Field(min_length=3)
 
-    ApprovalStatus: Literal["Pending", "Approved", "Rejected"] = "Pending"
+    
 
 
 class EmployeeLeaveCreate(EmployeeLeaveBase):
