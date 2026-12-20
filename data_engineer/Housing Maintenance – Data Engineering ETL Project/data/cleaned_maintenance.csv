@@ -1,0 +1,32 @@
+request_id,resident_name,tower,flat_number,email,mobile,maintenance_category,priority,request_datetime,completion_datetime,status,maintenance_cost,paid_amount,resident_rating,outstanding_amount,payment_status,resolution_hours,request_year,request_month,request_day,sla_limit,sla_status,resident_satisfaction,processed_datetime
+MR001,Amit Sharma,A,101,resident1@example.com,9000000001,Plumbing,High,2026-02-11 10:00:00,,Open,1200.0,0,,1200.0,Unpaid,,2026,2,11,24.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR002,Neha Gupta,A,102,resident2@example.com,9000000002,Electrical,Medium,2026-03-11 11:00:00,,In Progress,750.0,0,,750.0,Unpaid,,2026,3,11,48.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR013,Meera Joshi,C,113,resident13@example.com,9000000013,Water Supply,Low,2026-11-14 14:00:00,,Open,750.0,0,,750.0,Unpaid,,2026,11,14,72.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR014,Ravi Verma,B,114,resident14@example.com,9000000014,Elevator,Low,2026-11-18 09:00:00,,Open,2500.0,0,,2500.0,Unpaid,,2026,11,18,72.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR016,Meera Joshi,C,116,resident16@example.com,9000000016,Plumbing,High,2026-11-17 09:00:00,,Open,2500.5,500,,2000.5,Partially Paid,,2026,11,17,24.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR017,Priya Singh,C,117,resident17@example.com,9876543210,Plumbing,High,2026-11-18 10:00:00,,In Progress,1200.0,0,,1200.0,Unpaid,,2026,11,18,24.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR018,Meera Joshi,D,118,resident18@example.com,9000000018,Water Supply,Low,2026-11-19 11:00:00,2026-11-21 05:00:00,Completed,750.0,750,4.0,0.0,Paid,42.0,2026,11,19,72.0,Within SLA,Satisfied,2026-12-20 16:53:32.866166
+MR020,Priya Singh,D,120,resident20@example.com,9000000020,Security,High,2026-11-21 13:00:00,,Open,2500.0,0,,2500.0,Unpaid,,2026,11,21,24.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR022,Meera Joshi,B,122,resident22@example.com,9000000022,Electrical,High,2026-11-23 15:00:00,,In Progress,750.0,0,,750.0,Unpaid,,2026,11,23,24.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR023,Anil Jain,D,123,resident23@example.com,9000000023,Elevator,Medium,2026-11-24 16:00:00,,Open,1500.0,0,,1500.0,Unpaid,,2026,11,24,48.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR024,Meera Joshi,C,124,resident24@example.com,9000000024,Water Supply,Medium,2026-11-25 09:00:00,2026-11-27 09:00:00,Completed,2500.0,1000,1.0,1500.0,Partially Paid,48.0,2026,11,25,48.0,Within SLA,Dissatisfied,2026-12-20 16:53:32.866166
+MR025,Priya Singh,B,125,resident25@example.com,9000000025,Housekeeping,High,2026-01-11 10:00:00,,In Progress,1200.0,0,,1200.0,Unpaid,,2026,1,11,24.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR027,Ravi Verma,B,127,resident27@example.com,9000000027,Elevator,Medium,2026-03-11 12:00:00,2026-05-11 15:00:00,Completed,750.0,750,1.0,0.0,Paid,1467.0,2026,3,11,48.0,SLA Breached,Dissatisfied,2026-12-20 16:53:32.866166
+MR029,Neha Gupta,A,129,resident29@example.com,9000000029,Electrical,Low,2026-05-11 14:00:00,2026-11-30 12:00:00,Open,1200.0,0,,1200.0,Unpaid,4870.0,2026,5,11,72.0,SLA Breached,Not Rated,2026-12-20 16:53:32.866166
+MR030,Meera Joshi,D,130,resident30@example.com,9000000030,Plumbing,Low,2026-06-11 15:00:00,2026-08-11 21:00:00,Completed,500.0,500,,0.0,Paid,1470.0,2026,6,11,72.0,SLA Breached,Not Rated,2026-12-20 16:53:32.866166
+MR031,Meera Joshi,D,131,resident31@example.com,9000000031,Elevator,High,2026-07-11 16:00:00,,In Progress,750.0,0,,750.0,Unpaid,,2026,7,11,24.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR032,Anil Jain,D,132,resident32@example.com,9000000032,Electrical,Low,2026-08-11 09:00:00,,Open,2500.0,0,,2500.0,Unpaid,,2026,8,11,72.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR033,Priya Singh,C,133,resident33@example.com,9000000033,Housekeeping,Low,2026-09-11 10:00:00,2026-11-11 19:00:00,Completed,1200.0,1200,4.0,0.0,Paid,1473.0,2026,9,11,72.0,SLA Breached,Satisfied,2026-12-20 16:53:32.866166
+MR034,Neha Gupta,B,134,resident34@example.com,9000000034,Plumbing,Medium,2026-10-11 11:00:00,,Open,500.0,0,,500.0,Unpaid,,2026,10,11,48.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR035,Anil Jain,B,135,resident35@example.com,9000000035,Elevator,High,2026-11-11 12:00:00,,Open,2500.0,0,,2500.0,Unpaid,,2026,11,11,24.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR037,Amit Sharma,B,137,resident37@example.com,9000000037,Security,Low,2026-11-13 14:00:00,,In Progress,1200.0,0,,1200.0,Unpaid,,2026,11,13,72.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR038,Anil Jain,B,138,resident38@example.com,9000000038,Water Supply,Low,2026-11-14 15:00:00,,In Progress,750.0,0,,750.0,Unpaid,,2026,11,14,72.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR039,Priya Singh,D,139,resident39@example.com,9000000039,Electrical,High,2026-11-15 16:00:00,2026-11-18 07:00:00,Completed,750.0,750,1.0,0.0,Paid,63.0,2026,11,15,24.0,SLA Breached,Dissatisfied,2026-12-20 16:53:32.866166
+MR040,Ravi Verma,D,140,resident40@example.com,9000000040,Housekeeping,Medium,2026-11-16 09:00:00,,Open,1500.0,0,,1500.0,Unpaid,,2026,11,16,48.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR041,Amit Sharma,D,141,resident41@example.com,9000000041,Water Supply,Medium,2026-11-17 10:00:00,,Open,500.0,0,,500.0,Unpaid,,2026,11,17,48.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR042,Neha Gupta,B,142,resident42@example.com,9000000042,Elevator,Medium,2026-11-18 11:00:00,2026-11-21 05:00:00,Completed,750.0,750,2.0,0.0,Paid,66.0,2026,11,18,48.0,SLA Breached,Dissatisfied,2026-12-20 16:53:32.866166
+MR043,Neha Gupta,C,143,resident43@example.com,9000000043,Housekeeping,High,2026-11-19 12:00:00,,Open,1500.0,0,,1500.0,Unpaid,,2026,11,19,24.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR044,Anil Jain,A,144,resident44@example.com,9000000044,Plumbing,Low,2026-11-20 13:00:00,,Open,1500.0,0,,1500.0,Unpaid,,2026,11,20,72.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR045,Neha Gupta,B,145,resident45@example.com,9000000045,Housekeeping,Medium,2026-11-21 14:00:00,2026-11-24 11:00:00,Completed,500.0,500,4.0,0.0,Paid,69.0,2026,11,21,48.0,SLA Breached,Satisfied,2026-12-20 16:53:32.866166
+MR046,Priya Singh,A,146,resident46@example.com,9000000046,Electrical,Medium,2026-11-22 15:00:00,,Open,750.0,0,,750.0,Unpaid,,2026,11,22,48.0,Pending,Not Rated,2026-12-20 16:53:32.866166
+MR047,Ravi Verma,D,147,resident47@example.com,9000000047,Security,Medium,2026-11-23 16:00:00,,In Progress,1500.0,0,,1500.0,Unpaid,,2026,11,23,48.0,Pending,Not Rated,2026-12-20 16:53:32.866166
