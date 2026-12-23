@@ -1,0 +1,45 @@
+product_id,product_name,category,weight_grams,cost_price,selling_price,manufacturing_location,status
+P001,Dairy Milk,Chocolate,50,30.0,50.0,Malanpur,Active
+P002,5 Star,Chocolate,40,20.0,35.0,Induri,Active
+P004,Bournville,Dark Chocolate,80,65.0,100.0,Malanpur,Active
+P005,Celebrations,Gift Pack,200,150.0,250.0,Malanpur,Active
+P006,Dairy Milk 12G,Chocolate,12,6.0,10.0,Induri,Active
+P007,Dairy Milk 22G,Chocolate,22,12.0,20.0,Malanpur,Active
+P008,Dairy Milk 38G,Chocolate,38,24.0,40.0,Baddi,Active
+P009,Dairy Milk 100G,Chocolate,100,65.0,100.0,Malanpur,Active
+P010,Dairy Milk Silk 55G,Chocolate,55,50.0,85.0,Baddi,Active
+P011,Dairy Milk Silk 60G,Chocolate,60,55.0,95.0,Baddi,Active
+P012,Dairy Milk Silk 125G,Chocolate,125,100.0,160.0,Induri,Active
+P013,Dairy Milk Silk 150G,Chocolate,150,120.0,190.0,Sri City,Active
+P014,Dairy Milk Fruit & Nut 35G,Chocolate,35,27.0,45.0,Baddi,Active
+P015,Dairy Milk Fruit & Nut 80G,Chocolate,80,58.0,95.0,Sri City,Active
+P016,Dairy Milk Fruit & Nut 145G,Chocolate,145,100.0,170.0,Sri City,Active
+P017,Dairy Milk Fruit & Nut 200G,Chocolate,200,145.0,240.0,Malanpur,Active
+P018,Dairy Milk Roast Almond 36G,Chocolate,36,28.0,45.0,Malanpur,Active
+P019,Dairy Milk Roast Almond 82G,Chocolate,82,58.0,100.0,Pune,Active
+P020,Dairy Milk Roast Almond 140G,Chocolate,140,97.0,165.0,Induri,Active
+P021,Dairy Milk Roast Almond 180G,Chocolate,180,127.0,210.0,Malanpur,Active
+P022,5 Star 10G,Chocolate,10,5.0,10.0,Baddi,Active
+P023,5 Star 20G,Chocolate,20,10.0,20.0,Sri City,Active
+P024,5 Star 50G,Chocolate,50,30.0,50.0,Induri,Active
+P025,5 Star 80G,Chocolate,80,48.0,80.0,Baddi,Active
+P026,Perk 10G,Wafer,10,4.0,5.0,Sri City,Active
+P027,Perk 14G,Wafer,14,6.0,10.0,Induri,Active
+P028,Perk 25G,Wafer,25,11.0,20.0,Induri,Active
+P029,Perk 60G,Wafer,60,28.0,45.0,Malanpur,Active
+P030,Bournville 20G,Dark Chocolate,20,18.0,30.0,Pune,Active
+P031,Bournville 40G,Dark Chocolate,40,34.0,55.0,Baddi,Active
+P032,Bournville 90G,Dark Chocolate,90,75.0,125.0,Sri City,Active
+P033,Bournville 120G,Dark Chocolate,120,100.0,160.0,Baddi,Active
+P034,Fuse 20G,Chocolate,20,10.0,20.0,Sri City,Active
+P035,Fuse 30G,Chocolate,30,18.0,30.0,Pune,Active
+P036,Fuse 45G,Chocolate,45,26.0,45.0,Pune,Active
+P037,Fuse 75G,Chocolate,75,44.0,75.0,Pune,Active
+P038,Celebrations 100G,Gift Pack,100,75.0,125.0,Sri City,Active
+P039,Celebrations 150G,Gift Pack,150,110.0,180.0,Malanpur,Active
+P040,Celebrations 300G,Gift Pack,300,230.0,350.0,Pune,Active
+P041,Celebrations 450G,Gift Pack,450,335.0,550.0,Baddi,Active
+P042,Gems 7G,Confectionery,7,3.0,5.0,Sri City,Inactive
+P043,Gems 16G,Confectionery,16,8.0,15.0,Sri City,Active
+P044,Gems 35G,Confectionery,35,17.0,30.0,Induri,Active
+P045,Gems 80G,Confectionery,80,38.0,65.0,Malanpur,Inactive

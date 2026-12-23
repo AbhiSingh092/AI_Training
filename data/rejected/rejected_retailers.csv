@@ -1,0 +1,12 @@
+retailer_id,retailer_name,retailer_type,city,state,region,contact_number,registration_date,status
+R001,Fresh Mart,Supermarket,Delhi,Delhi,North,1200000001,2018-11-22,Active
+R091,,Supermarket,Delhi,Delhi,North,1200000091,2018-11-22,Active
+R092,City Retail,Retailer,Mumbai,Maharashtra,West,12345,2023-03-17,Active
+R093,National Traders,Distributor,Pune,Maharashtra,Central,1200000093,2018-04-12,Active
+R094,Smart Bazaar,Supermarket,Bengaluru,Karnataka,South,1200000094,,Active
+R095,Eastern Stores,Retailer,,West Bengal,East,1200000095,2023-10-21,Active
+R096,Urban Distributors Noida 1,Supermarket,Noida,,North,1200000096,2018-05-02,Active
+R097,Unity Retail Jaipur 1,Retailer,Jaipur,Rajasthan,North,,2018-03-06,Active
+RET098,Metro Retail Lucknow 1,Distributor,Lucknow,Uttar Pradesh,North,1200000098,2018-10-08,Active
+R099,Lotus Supermarket Ahmedabad 1,Retailer,Ahmedabad,Gujarat,West,1200000099,,Active
+R001,Fresh Mart,Supermarket,Delhi,Delhi,North,1200000001,2018-11-22,Active

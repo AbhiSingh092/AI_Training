@@ -1,0 +1,131 @@
+inventory_id,product_id,product_name,category,warehouse_name,warehouse_city,opening_stock,received_stock,dispatched_stock,damaged_stock,closing_stock,reorder_level,inventory_value,stock_status
+I001,P001,Dairy Milk,Chocolate,Delhi Distribution Centre,Delhi,1000.0,500,700,10,790.0,200,23700.0,Available
+I002,P002,5 Star,Chocolate,Mumbai Distribution Centre,Mumbai,800.0,300,900,5,195.0,250,3900.0,Low Stock
+I006,P001,Dairy Milk,Chocolate,Mumbai Distribution Centre,Mumbai,1050.0,300,1344,6,0.0,100,0.0,Out of Stock
+I007,P001,Dairy Milk,Chocolate,Bengaluru Distribution Centre,Bengaluru,800.0,150,248,11,691.0,150,20730.0,Available
+I008,P001,Dairy Milk,Chocolate,Hyderabad Distribution Centre,Hyderabad,700.0,400,46,15,1039.0,200,31170.0,Available
+I009,P002,5 Star,Chocolate,Jaipur Distribution Centre,Jaipur,1350.0,250,1594,6,0.0,200,0.0,Out of Stock
+I010,P002,5 Star,Chocolate,Bengaluru Distribution Centre,Bengaluru,1400.0,200,985,8,607.0,250,12140.0,Available
+I011,P002,5 Star,Chocolate,Pune Distribution Centre,Pune,1150.0,250,1153,6,241.0,200,4820.0,Available
+I015,P004,Bournville,Dark Chocolate,Mumbai Distribution Centre,Mumbai,750.0,500,954,15,281.0,200,18265.0,Available
+I016,P004,Bournville,Dark Chocolate,Surat Distribution Centre,Surat,1450.0,300,1588,9,153.0,250,9945.0,Low Stock
+I017,P005,Celebrations,Gift Pack,Ahmedabad Distribution Centre,Ahmedabad,400.0,600,763,4,233.0,200,34950.0,Available
+I018,P005,Celebrations,Gift Pack,Chennai Distribution Centre,Chennai,350.0,200,59,7,484.0,150,72600.0,Available
+I019,P006,Dairy Milk 12G,Chocolate,Delhi Distribution Centre,Delhi,400.0,600,318,3,679.0,200,4074.0,Available
+I020,P006,Dairy Milk 12G,Chocolate,Surat Distribution Centre,Surat,1150.0,500,321,11,1318.0,200,7908.0,Available
+I021,P006,Dairy Milk 12G,Chocolate,Noida Distribution Centre,Noida,250.0,250,139,12,349.0,250,2094.0,Available
+I022,P007,Dairy Milk 22G,Chocolate,Surat Distribution Centre,Surat,600.0,0,49,1,550.0,150,6600.0,Available
+I023,P007,Dairy Milk 22G,Chocolate,Hyderabad Distribution Centre,Hyderabad,300.0,100,324,3,73.0,200,876.0,Low Stock
+I024,P007,Dairy Milk 22G,Chocolate,Noida Distribution Centre,Noida,300.0,450,26,0,724.0,250,8688.0,Available
+I025,P008,Dairy Milk 38G,Chocolate,Kolkata Distribution Centre,Kolkata,450.0,0,270,9,171.0,150,4104.0,Available
+I026,P008,Dairy Milk 38G,Chocolate,Surat Distribution Centre,Surat,500.0,50,18,2,530.0,250,12720.0,Available
+I027,P008,Dairy Milk 38G,Chocolate,Mumbai Distribution Centre,Mumbai,1000.0,500,114,13,1373.0,250,32952.0,Available
+I028,P009,Dairy Milk 100G,Chocolate,Kolkata Distribution Centre,Kolkata,950.0,200,867,1,282.0,250,18330.0,Available
+I029,P009,Dairy Milk 100G,Chocolate,Bengaluru Distribution Centre,Bengaluru,1150.0,350,199,8,1293.0,200,84045.0,Available
+I030,P009,Dairy Milk 100G,Chocolate,Chennai Distribution Centre,Chennai,1250.0,450,364,0,1336.0,150,86840.0,Available
+I031,P010,Dairy Milk Silk 55G,Chocolate,Ahmedabad Distribution Centre,Ahmedabad,350.0,450,477,0,323.0,200,16150.0,Available
+I032,P010,Dairy Milk Silk 55G,Chocolate,Jaipur Distribution Centre,Jaipur,1350.0,300,1098,3,549.0,250,27450.0,Available
+I033,P010,Dairy Milk Silk 55G,Chocolate,Mumbai Distribution Centre,Mumbai,950.0,550,643,11,846.0,150,42300.0,Available
+I034,P011,Dairy Milk Silk 60G,Chocolate,Jaipur Distribution Centre,Jaipur,350.0,600,908,7,35.0,100,1925.0,Low Stock
+I035,P011,Dairy Milk Silk 60G,Chocolate,Mumbai Distribution Centre,Mumbai,750.0,400,1120,14,16.0,200,880.0,Low Stock
+I036,P011,Dairy Milk Silk 60G,Chocolate,Pune Distribution Centre,Pune,950.0,550,1180,15,305.0,200,16775.0,Available
+I037,P012,Dairy Milk Silk 125G,Chocolate,Ahmedabad Distribution Centre,Ahmedabad,1000.0,350,791,1,558.0,150,55800.0,Available
+I038,P012,Dairy Milk Silk 125G,Chocolate,Mumbai Distribution Centre,Mumbai,1400.0,500,601,2,1297.0,250,129700.0,Available
+I039,P012,Dairy Milk Silk 125G,Chocolate,Kolkata Distribution Centre,Kolkata,1100.0,600,1141,5,554.0,100,55400.0,Available
+I040,P013,Dairy Milk Silk 150G,Chocolate,Kolkata Distribution Centre,Kolkata,700.0,500,1084,15,101.0,200,12120.0,Low Stock
+I041,P013,Dairy Milk Silk 150G,Chocolate,Chennai Distribution Centre,Chennai,1500.0,600,1707,3,390.0,150,46800.0,Available
+I042,P013,Dairy Milk Silk 150G,Chocolate,Hyderabad Distribution Centre,Hyderabad,850.0,350,4,12,1184.0,250,142080.0,Available
+I043,P014,Dairy Milk Fruit & Nut 35G,Chocolate,Jaipur Distribution Centre,Jaipur,350.0,350,604,1,95.0,100,2565.0,Low Stock
+I044,P014,Dairy Milk Fruit & Nut 35G,Chocolate,Pune Distribution Centre,Pune,900.0,450,1195,1,154.0,100,4158.0,Available
+I045,P014,Dairy Milk Fruit & Nut 35G,Chocolate,Chennai Distribution Centre,Chennai,900.0,250,702,6,442.0,200,11934.0,Available
+I046,P015,Dairy Milk Fruit & Nut 80G,Chocolate,Jaipur Distribution Centre,Jaipur,700.0,250,579,15,356.0,100,20648.0,Available
+I047,P015,Dairy Milk Fruit & Nut 80G,Chocolate,Noida Distribution Centre,Noida,1000.0,300,381,15,904.0,150,52432.0,Available
+I048,P015,Dairy Milk Fruit & Nut 80G,Chocolate,Hyderabad Distribution Centre,Hyderabad,1250.0,300,1430,7,113.0,200,6554.0,Low Stock
+I049,P016,Dairy Milk Fruit & Nut 145G,Chocolate,Pune Distribution Centre,Pune,800.0,250,1043,7,0.0,100,0.0,Out of Stock
+I050,P016,Dairy Milk Fruit & Nut 145G,Chocolate,Surat Distribution Centre,Surat,1350.0,450,216,12,1572.0,100,157200.0,Available
+I051,P016,Dairy Milk Fruit & Nut 145G,Chocolate,Delhi Distribution Centre,Delhi,1300.0,300,705,7,888.0,250,88800.0,Available
+I052,P017,Dairy Milk Fruit & Nut 200G,Chocolate,Mumbai Distribution Centre,Mumbai,700.0,100,698,5,97.0,100,14065.0,Low Stock
+I053,P017,Dairy Milk Fruit & Nut 200G,Chocolate,Noida Distribution Centre,Noida,1000.0,50,697,3,350.0,250,50750.0,Available
+I054,P017,Dairy Milk Fruit & Nut 200G,Chocolate,Pune Distribution Centre,Pune,950.0,150,702,15,383.0,150,55535.0,Available
+I055,P018,Dairy Milk Roast Almond 36G,Chocolate,Chennai Distribution Centre,Chennai,600.0,600,232,6,962.0,250,26936.0,Available
+I056,P018,Dairy Milk Roast Almond 36G,Chocolate,Mumbai Distribution Centre,Mumbai,350.0,300,4,8,638.0,100,17864.0,Available
+I057,P018,Dairy Milk Roast Almond 36G,Chocolate,Pune Distribution Centre,Pune,450.0,50,352,2,146.0,100,4088.0,Available
+I058,P019,Dairy Milk Roast Almond 82G,Chocolate,Kolkata Distribution Centre,Kolkata,800.0,400,933,1,266.0,150,15428.0,Available
+I059,P019,Dairy Milk Roast Almond 82G,Chocolate,Bengaluru Distribution Centre,Bengaluru,450.0,500,198,9,743.0,200,43094.0,Available
+I060,P019,Dairy Milk Roast Almond 82G,Chocolate,Hyderabad Distribution Centre,Hyderabad,1400.0,600,365,14,1621.0,200,94018.0,Available
+I061,P020,Dairy Milk Roast Almond 140G,Chocolate,Jaipur Distribution Centre,Jaipur,550.0,450,115,10,875.0,250,84875.0,Available
+I062,P020,Dairy Milk Roast Almond 140G,Chocolate,Hyderabad Distribution Centre,Hyderabad,700.0,450,484,2,664.0,250,64408.0,Available
+I063,P020,Dairy Milk Roast Almond 140G,Chocolate,Lucknow Distribution Centre,Lucknow,1300.0,200,217,13,1270.0,150,123190.0,Available
+I064,P021,Dairy Milk Roast Almond 180G,Chocolate,Chennai Distribution Centre,Chennai,1450.0,500,993,4,953.0,150,121031.0,Available
+I065,P021,Dairy Milk Roast Almond 180G,Chocolate,Mumbai Distribution Centre,Mumbai,800.0,50,277,2,571.0,250,72517.0,Available
+I066,P021,Dairy Milk Roast Almond 180G,Chocolate,Lucknow Distribution Centre,Lucknow,850.0,100,590,7,353.0,150,44831.0,Available
+I067,P022,5 Star 10G,Chocolate,Kolkata Distribution Centre,Kolkata,1000.0,550,1377,13,160.0,150,800.0,Available
+I068,P022,5 Star 10G,Chocolate,Ahmedabad Distribution Centre,Ahmedabad,1350.0,550,30,6,1864.0,100,9320.0,Available
+I069,P022,5 Star 10G,Chocolate,Pune Distribution Centre,Pune,250.0,500,513,11,226.0,150,1130.0,Available
+I070,P023,5 Star 20G,Chocolate,Jaipur Distribution Centre,Jaipur,1250.0,50,1076,10,214.0,150,2140.0,Available
+I071,P023,5 Star 20G,Chocolate,Noida Distribution Centre,Noida,1300.0,200,1489,11,0.0,250,0.0,Out of Stock
+I072,P023,5 Star 20G,Chocolate,Delhi Distribution Centre,Delhi,1400.0,50,396,0,1054.0,250,10540.0,Available
+I073,P024,5 Star 50G,Chocolate,Delhi Distribution Centre,Delhi,300.0,50,254,14,82.0,200,2460.0,Low Stock
+I074,P024,5 Star 50G,Chocolate,Kolkata Distribution Centre,Kolkata,850.0,0,816,1,33.0,150,990.0,Low Stock
+I075,P024,5 Star 50G,Chocolate,Noida Distribution Centre,Noida,1200.0,200,1261,7,132.0,200,3960.0,Low Stock
+I076,P025,5 Star 80G,Chocolate,Kolkata Distribution Centre,Kolkata,1350.0,350,528,1,1171.0,250,56208.0,Available
+I077,P025,5 Star 80G,Chocolate,Ahmedabad Distribution Centre,Ahmedabad,1050.0,450,1066,10,424.0,250,20352.0,Available
+I078,P025,5 Star 80G,Chocolate,Hyderabad Distribution Centre,Hyderabad,450.0,0,281,13,156.0,100,7488.0,Available
+I079,P026,Perk 10G,Wafer,Ahmedabad Distribution Centre,Ahmedabad,1250.0,250,504,15,981.0,150,3924.0,Available
+I080,P026,Perk 10G,Wafer,Bengaluru Distribution Centre,Bengaluru,1150.0,250,759,11,630.0,200,2520.0,Available
+I081,P026,Perk 10G,Wafer,Kolkata Distribution Centre,Kolkata,750.0,550,802,11,487.0,200,1948.0,Available
+I082,P027,Perk 14G,Wafer,Ahmedabad Distribution Centre,Ahmedabad,550.0,500,901,10,139.0,150,834.0,Low Stock
+I083,P027,Perk 14G,Wafer,Mumbai Distribution Centre,Mumbai,850.0,100,841,13,96.0,100,576.0,Low Stock
+I084,P027,Perk 14G,Wafer,Lucknow Distribution Centre,Lucknow,350.0,150,61,5,434.0,250,2604.0,Available
+I085,P028,Perk 25G,Wafer,Lucknow Distribution Centre,Lucknow,900.0,350,76,5,1169.0,250,12859.0,Available
+I086,P028,Perk 25G,Wafer,Hyderabad Distribution Centre,Hyderabad,1500.0,0,798,14,688.0,250,7568.0,Available
+I087,P028,Perk 25G,Wafer,Jaipur Distribution Centre,Jaipur,450.0,250,281,5,414.0,200,4554.0,Available
+I088,P029,Perk 60G,Wafer,Pune Distribution Centre,Pune,1500.0,0,222,0,1278.0,200,35784.0,Available
+I089,P029,Perk 60G,Wafer,Ahmedabad Distribution Centre,Ahmedabad,300.0,400,374,11,315.0,200,8820.0,Available
+I090,P029,Perk 60G,Wafer,Hyderabad Distribution Centre,Hyderabad,300.0,550,845,5,0.0,100,0.0,Out of Stock
+I091,P030,Bournville 20G,Dark Chocolate,Pune Distribution Centre,Pune,1200.0,250,571,0,879.0,150,15822.0,Available
+I092,P030,Bournville 20G,Dark Chocolate,Bengaluru Distribution Centre,Bengaluru,1200.0,200,299,13,1088.0,100,19584.0,Available
+I093,P030,Bournville 20G,Dark Chocolate,Hyderabad Distribution Centre,Hyderabad,1150.0,600,798,10,942.0,200,16956.0,Available
+I094,P031,Bournville 40G,Dark Chocolate,Pune Distribution Centre,Pune,600.0,50,539,6,105.0,150,3570.0,Low Stock
+I095,P031,Bournville 40G,Dark Chocolate,Lucknow Distribution Centre,Lucknow,1250.0,50,269,3,1028.0,250,34952.0,Available
+I096,P031,Bournville 40G,Dark Chocolate,Delhi Distribution Centre,Delhi,650.0,600,1220,15,15.0,250,510.0,Low Stock
+I097,P032,Bournville 90G,Dark Chocolate,Mumbai Distribution Centre,Mumbai,1250.0,300,612,14,924.0,200,69300.0,Available
+I098,P032,Bournville 90G,Dark Chocolate,Jaipur Distribution Centre,Jaipur,1100.0,150,416,10,824.0,150,61800.0,Available
+I099,P032,Bournville 90G,Dark Chocolate,Surat Distribution Centre,Surat,1250.0,450,356,9,1335.0,100,100125.0,Available
+I100,P033,Bournville 120G,Dark Chocolate,Ahmedabad Distribution Centre,Ahmedabad,950.0,400,548,3,799.0,100,79900.0,Available
+I101,P033,Bournville 120G,Dark Chocolate,Noida Distribution Centre,Noida,1500.0,450,298,15,1637.0,200,163700.0,Available
+I102,P033,Bournville 120G,Dark Chocolate,Hyderabad Distribution Centre,Hyderabad,1350.0,0,175,5,1170.0,100,117000.0,Available
+I103,P034,Fuse 20G,Chocolate,Jaipur Distribution Centre,Jaipur,1350.0,0,152,6,1192.0,150,11920.0,Available
+I104,P034,Fuse 20G,Chocolate,Lucknow Distribution Centre,Lucknow,1150.0,550,1513,15,172.0,100,1720.0,Available
+I105,P034,Fuse 20G,Chocolate,Hyderabad Distribution Centre,Hyderabad,1150.0,500,119,8,1523.0,150,15230.0,Available
+I106,P035,Fuse 30G,Chocolate,Pune Distribution Centre,Pune,1150.0,100,1249,1,0.0,200,0.0,Out of Stock
+I107,P035,Fuse 30G,Chocolate,Bengaluru Distribution Centre,Bengaluru,950.0,400,1215,2,133.0,150,2394.0,Low Stock
+I108,P035,Fuse 30G,Chocolate,Mumbai Distribution Centre,Mumbai,1100.0,200,796,11,493.0,200,8874.0,Available
+I109,P036,Fuse 45G,Chocolate,Mumbai Distribution Centre,Mumbai,1250.0,50,434,9,857.0,100,22282.0,Available
+I110,P036,Fuse 45G,Chocolate,Kolkata Distribution Centre,Kolkata,450.0,350,654,5,141.0,100,3666.0,Available
+I111,P036,Fuse 45G,Chocolate,Pune Distribution Centre,Pune,800.0,0,639,4,157.0,150,4082.0,Available
+I112,P037,Fuse 75G,Chocolate,Lucknow Distribution Centre,Lucknow,650.0,550,532,8,660.0,100,29040.0,Available
+I113,P037,Fuse 75G,Chocolate,Surat Distribution Centre,Surat,850.0,250,323,5,772.0,200,33968.0,Available
+I114,P037,Fuse 75G,Chocolate,Chennai Distribution Centre,Chennai,1000.0,600,1539,2,59.0,100,2596.0,Low Stock
+I115,P038,Celebrations 100G,Gift Pack,Pune Distribution Centre,Pune,1150.0,200,912,9,429.0,150,32175.0,Available
+I116,P038,Celebrations 100G,Gift Pack,Lucknow Distribution Centre,Lucknow,1250.0,200,524,5,921.0,150,69075.0,Available
+I117,P038,Celebrations 100G,Gift Pack,Hyderabad Distribution Centre,Hyderabad,850.0,250,348,7,745.0,100,55875.0,Available
+I118,P039,Celebrations 150G,Gift Pack,Delhi Distribution Centre,Delhi,1050.0,150,1188,12,0.0,250,0.0,Out of Stock
+I119,P039,Celebrations 150G,Gift Pack,Chennai Distribution Centre,Chennai,700.0,50,544,14,192.0,100,21120.0,Available
+I120,P039,Celebrations 150G,Gift Pack,Surat Distribution Centre,Surat,400.0,550,676,0,274.0,250,30140.0,Available
+I121,P040,Celebrations 300G,Gift Pack,Ahmedabad Distribution Centre,Ahmedabad,450.0,200,314,5,331.0,200,76130.0,Available
+I122,P040,Celebrations 300G,Gift Pack,Delhi Distribution Centre,Delhi,850.0,250,939,5,156.0,150,35880.0,Available
+I123,P040,Celebrations 300G,Gift Pack,Surat Distribution Centre,Surat,1050.0,550,132,11,1457.0,250,335110.0,Available
+I124,P041,Celebrations 450G,Gift Pack,Noida Distribution Centre,Noida,450.0,150,184,15,401.0,250,134335.0,Available
+I125,P041,Celebrations 450G,Gift Pack,Delhi Distribution Centre,Delhi,350.0,0,150,13,187.0,150,62645.0,Available
+I126,P041,Celebrations 450G,Gift Pack,Lucknow Distribution Centre,Lucknow,1300.0,50,1281,14,55.0,150,18425.0,Low Stock
+I127,P042,Gems 7G,Confectionery,Bengaluru Distribution Centre,Bengaluru,1400.0,600,70,0,1930.0,250,5790.0,Available
+I128,P042,Gems 7G,Confectionery,Delhi Distribution Centre,Delhi,250.0,50,119,9,172.0,150,516.0,Available
+I129,P042,Gems 7G,Confectionery,Lucknow Distribution Centre,Lucknow,800.0,450,120,4,1126.0,200,3378.0,Available
+I130,P043,Gems 16G,Confectionery,Delhi Distribution Centre,Delhi,1100.0,500,57,9,1534.0,250,12272.0,Available
+I131,P043,Gems 16G,Confectionery,Ahmedabad Distribution Centre,Ahmedabad,800.0,550,791,13,546.0,250,4368.0,Available
+I132,P043,Gems 16G,Confectionery,Lucknow Distribution Centre,Lucknow,1100.0,300,1021,10,369.0,250,2952.0,Available
+I133,P044,Gems 35G,Confectionery,Chennai Distribution Centre,Chennai,1300.0,250,1121,3,426.0,150,7242.0,Available
+I134,P044,Gems 35G,Confectionery,Pune Distribution Centre,Pune,700.0,100,666,10,124.0,150,2108.0,Low Stock
+I135,P044,Gems 35G,Confectionery,Delhi Distribution Centre,Delhi,850.0,200,515,0,535.0,100,9095.0,Available
+I145,P037,Fuse 75G,Chocolate,Chennai Distribution Centre,Chennai,1000.0,600,1539,2,59.0,100,2596.0,Low Stock
